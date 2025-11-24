@@ -1,0 +1,45 @@
+VERSION ""
+
+NS_ :
+	BA_
+	BA_DEF_
+	BA_DEF_DEF_
+	BA_DEF_DEF_REL_
+	BA_DEF_REL_
+	BA_DEF_SGTYPE_
+	BA_REL_
+	BA_SGTYPE_
+	BO_TX_BU_
+	BU_BO_REL_
+	BU_EV_REL_
+	BU_SG_REL_
+	CAT_
+	CAT_DEF_
+	CM_
+	ENVVAR_DATA_
+	EV_DATA_
+	FILTER
+	NS_DESC_
+	SIG_GROUP_
+	SIG_TYPE_REF_
+	SIG_VALTYPE_
+	SG_MUL_VAL_
+	VAL_
+	VAL_TABLE_
+
+BS_:
+
+BU_:
+
+BO_ 100 Vehspeed: 8 Vector__XXX
+ SG_ Vehspeed : 7|16@0+ (0.01,0) [0|655.35] "km/h" Vector__XXX
+
+BO_ 101 Gear: 8 Vector__XXX
+ SG_ ReverseGear : 16|1@1+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 102 Lighting: 8 Vector__XXX
+ SG_ Illumination : 24|8@1+ (1,0) [0|255] "" Vector__XXX
+
+BO_ 103 SteeringWheel: 8 Vector__XXX
+ SG_ SWC_Buttons : 0|8@1+ (1,0) [0|255] "" Vector__XXX
+  VAL_ 103 SWC_Buttons 0 "NO_BUTTON" 1 "VOLUME_UP" 2 "VOLUME_DOWN" 3 "SOURCE" 4 "CALL_ACCEPT" 5 "CALL_REJECT" 6 "VOICE_COMMAND" 7 "MODE" ;
